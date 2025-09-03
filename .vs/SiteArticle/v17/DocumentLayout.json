@@ -1,0 +1,671 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Site\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|c:\\site\\app_code\\datalayerexperience.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:app_code\\datalayerexperience.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\statoffreemploi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:statoffreemploi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\detailcondidature.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:detailcondidature.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\statoffreemploi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:statoffreemploi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\statsalaire.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:statsalaire.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\statconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:statconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\statsalaire.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:statsalaire.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\pagehomes.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:pagehomes.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\statconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:statconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\app_code\\stathelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:app_code\\stathelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\pagehomes.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:pagehomes.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\listjobs.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:listjobs.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\gestionconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:gestionconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\listecandidatures.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:listecandidatures.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\listecandidatures.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:listecandidatures.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\suppressionjob.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:suppressionjob.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\suppressionjob.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:suppressionjob.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\detailcondidature.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:detailcondidature.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\modificationcandidature.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:modificationcandidature.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\modificationcandidature.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:modificationcandidature.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\modifydemandeconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:modifydemandeconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\modifydemandeconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:modifydemandeconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\listeressource.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:listeressource.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\app_code\\datalayerexperience.dbml.layout||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:app_code\\datalayerexperience.dbml.layout||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\app_code\\datalayerexperience.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:app_code\\datalayerexperience.dbml||{B465B5AD-8799-4507-B90A-EE29ACF36AF9}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\modificationjob.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:modificationjob.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\ajoutjob.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:ajoutjob.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\ajoutjob.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:ajoutjob.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\modificationjob.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:modificationjob.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\modificationemployer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:modificationemployer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\creerdemendeconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:creerdemendeconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\creerdemendeconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:creerdemendeconge.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\gestionconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:gestionconge.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\suppressionemployer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:suppressionemployer.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|C:\\Site\\suppressionemployer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6CD46826-FD5F-4723-88B5-5CAC38E633A0}|C:\\Site|solutionrelative:suppressionemployer.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 274,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatOffreEmploi.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\StatOffreEmploi.aspx.cs",
+              "RelativeDocumentMoniker": "StatOffreEmploi.aspx.cs",
+              "ToolTip": "C:\\Site\\StatOffreEmploi.aspx.cs",
+              "RelativeToolTip": "StatOffreEmploi.aspx.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:48:58.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataLayerExperience.designer.cs",
+              "DocumentMoniker": "C:\\Site\\App_Code\\DataLayerExperience.designer.cs",
+              "RelativeDocumentMoniker": "App_Code\\DataLayerExperience.designer.cs",
+              "ToolTip": "C:\\Site\\App_Code\\DataLayerExperience.designer.cs",
+              "RelativeToolTip": "App_Code\\DataLayerExperience.designer.cs",
+              "ViewState": "AgIAALEHAAAAAAAAAAAUwPsHAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:46:48.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetailCondidature.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\DetailCondidature.aspx.cs",
+              "RelativeDocumentMoniker": "DetailCondidature.aspx.cs",
+              "ToolTip": "C:\\Site\\DetailCondidature.aspx.cs",
+              "RelativeToolTip": "DetailCondidature.aspx.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowC0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T16:40:48.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatOffreEmploi.aspx",
+              "DocumentMoniker": "C:\\Site\\StatOffreEmploi.aspx",
+              "RelativeDocumentMoniker": "StatOffreEmploi.aspx",
+              "ToolTip": "C:\\Site\\StatOffreEmploi.aspx",
+              "RelativeToolTip": "StatOffreEmploi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-19T13:43:00.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StatSalaire.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\StatSalaire.aspx.cs",
+              "RelativeDocumentMoniker": "StatSalaire.aspx.cs",
+              "ToolTip": "C:\\Site\\StatSalaire.aspx.cs",
+              "RelativeToolTip": "StatSalaire.aspx.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowCkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:48:32.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StatConge.aspx",
+              "DocumentMoniker": "C:\\Site\\StatConge.aspx",
+              "RelativeDocumentMoniker": "StatConge.aspx",
+              "ToolTip": "C:\\Site\\StatConge.aspx",
+              "RelativeToolTip": "StatConge.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-19T13:42:39.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StatSalaire.aspx",
+              "DocumentMoniker": "C:\\Site\\StatSalaire.aspx",
+              "RelativeDocumentMoniker": "StatSalaire.aspx",
+              "ToolTip": "C:\\Site\\StatSalaire.aspx",
+              "RelativeToolTip": "StatSalaire.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-19T13:42:22.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pagehomes.aspx",
+              "DocumentMoniker": "C:\\Site\\Pagehomes.aspx",
+              "RelativeDocumentMoniker": "Pagehomes.aspx",
+              "ToolTip": "C:\\Site\\Pagehomes.aspx",
+              "RelativeToolTip": "Pagehomes.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-18T15:18:23.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StatConge.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\StatConge.aspx.cs",
+              "RelativeDocumentMoniker": "StatConge.aspx.cs",
+              "ToolTip": "C:\\Site\\StatConge.aspx.cs",
+              "RelativeToolTip": "StatConge.aspx.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:48:49.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StatHelper.cs",
+              "DocumentMoniker": "C:\\Site\\App_Code\\StatHelper.cs",
+              "RelativeDocumentMoniker": "App_Code\\StatHelper.cs",
+              "ToolTip": "C:\\Site\\App_Code\\StatHelper.cs",
+              "RelativeToolTip": "App_Code\\StatHelper.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAEAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:47:20.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Site\\Default.aspx",
+              "RelativeDocumentMoniker": "Default.aspx",
+              "ToolTip": "C:\\Site\\Default.aspx",
+              "RelativeToolTip": "Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T16:53:05.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Default.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\Default.aspx.cs",
+              "RelativeDocumentMoniker": "Default.aspx.cs",
+              "ToolTip": "C:\\Site\\Default.aspx.cs",
+              "RelativeToolTip": "Default.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T13:57:05.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ListJobs.aspx",
+              "DocumentMoniker": "C:\\Site\\ListJobs.aspx",
+              "RelativeDocumentMoniker": "ListJobs.aspx",
+              "ToolTip": "C:\\Site\\ListJobs.aspx",
+              "RelativeToolTip": "ListJobs.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T16:51:04.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pagehomes.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\Pagehomes.aspx.cs",
+              "RelativeDocumentMoniker": "Pagehomes.aspx.cs",
+              "ToolTip": "C:\\Site\\Pagehomes.aspx.cs",
+              "RelativeToolTip": "Pagehomes.aspx.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAIwFwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T15:18:23.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SuppressionJob.aspx",
+              "DocumentMoniker": "C:\\Site\\SuppressionJob.aspx",
+              "RelativeDocumentMoniker": "SuppressionJob.aspx",
+              "ToolTip": "C:\\Site\\SuppressionJob.aspx",
+              "RelativeToolTip": "SuppressionJob.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T18:37:26.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ListeCandidatures.aspx",
+              "DocumentMoniker": "C:\\Site\\ListeCandidatures.aspx",
+              "RelativeDocumentMoniker": "ListeCandidatures.aspx",
+              "ToolTip": "C:\\Site\\ListeCandidatures.aspx",
+              "RelativeToolTip": "ListeCandidatures.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T18:40:50.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GestionConge.aspx",
+              "DocumentMoniker": "C:\\Site\\GestionConge.aspx",
+              "RelativeDocumentMoniker": "GestionConge.aspx",
+              "ToolTip": "C:\\Site\\GestionConge.aspx*",
+              "RelativeToolTip": "GestionConge.aspx*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-14T13:36:40.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SuppressionJob.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\SuppressionJob.aspx.cs",
+              "RelativeDocumentMoniker": "SuppressionJob.aspx.cs",
+              "ToolTip": "C:\\Site\\SuppressionJob.aspx.cs",
+              "RelativeToolTip": "SuppressionJob.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAApwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T18:38:36.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ListeCandidatures.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\ListeCandidatures.aspx.cs",
+              "RelativeDocumentMoniker": "ListeCandidatures.aspx.cs",
+              "ToolTip": "C:\\Site\\ListeCandidatures.aspx.cs",
+              "RelativeToolTip": "ListeCandidatures.aspx.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAowLcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T14:13:24.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DetailCondidature.aspx",
+              "DocumentMoniker": "C:\\Site\\DetailCondidature.aspx",
+              "RelativeDocumentMoniker": "DetailCondidature.aspx",
+              "ToolTip": "C:\\Site\\DetailCondidature.aspx",
+              "RelativeToolTip": "DetailCondidature.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-17T16:17:54.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ModificationCandidature.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\ModificationCandidature.aspx.cs",
+              "RelativeDocumentMoniker": "ModificationCandidature.aspx.cs",
+              "ToolTip": "C:\\Site\\ModificationCandidature.aspx.cs",
+              "RelativeToolTip": "ModificationCandidature.aspx.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAMwFYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T15:07:38.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ModificationCandidature.aspx",
+              "DocumentMoniker": "C:\\Site\\ModificationCandidature.aspx",
+              "RelativeDocumentMoniker": "ModificationCandidature.aspx",
+              "ToolTip": "C:\\Site\\ModificationCandidature.aspx",
+              "RelativeToolTip": "ModificationCandidature.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-17T15:01:45.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ModifyDemandeConge.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\ModifyDemandeConge.aspx.cs",
+              "RelativeDocumentMoniker": "ModifyDemandeConge.aspx.cs",
+              "ToolTip": "C:\\Site\\ModifyDemandeConge.aspx.cs",
+              "RelativeToolTip": "ModifyDemandeConge.aspx.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAgwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:24:57.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ModifyDemandeConge.aspx",
+              "DocumentMoniker": "C:\\Site\\ModifyDemandeConge.aspx",
+              "RelativeDocumentMoniker": "ModifyDemandeConge.aspx",
+              "ToolTip": "C:\\Site\\ModifyDemandeConge.aspx",
+              "RelativeToolTip": "ModifyDemandeConge.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T15:13:39.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ListeRessource.aspx",
+              "DocumentMoniker": "C:\\Site\\ListeRessource.aspx",
+              "RelativeDocumentMoniker": "ListeRessource.aspx",
+              "ToolTip": "C:\\Site\\ListeRessource.aspx",
+              "RelativeToolTip": "ListeRessource.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-14T15:13:05.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DataLayerExperience.dbml.layout",
+              "DocumentMoniker": "C:\\Site\\App_Code\\DataLayerExperience.dbml.layout",
+              "RelativeDocumentMoniker": "App_Code\\DataLayerExperience.dbml.layout",
+              "ToolTip": "C:\\Site\\App_Code\\DataLayerExperience.dbml.layout",
+              "RelativeToolTip": "App_Code\\DataLayerExperience.dbml.layout",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-17T10:27:51.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DataLayerExperience.dbml",
+              "DocumentMoniker": "C:\\Site\\App_Code\\DataLayerExperience.dbml",
+              "RelativeDocumentMoniker": "App_Code\\DataLayerExperience.dbml",
+              "ToolTip": "C:\\Site\\App_Code\\DataLayerExperience.dbml",
+              "RelativeToolTip": "App_Code\\DataLayerExperience.dbml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001722|",
+              "WhenOpened": "2025-08-16T13:00:58.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ModificationJob.aspx",
+              "DocumentMoniker": "C:\\Site\\ModificationJob.aspx",
+              "RelativeDocumentMoniker": "ModificationJob.aspx",
+              "ToolTip": "C:\\Site\\ModificationJob.aspx",
+              "RelativeToolTip": "ModificationJob.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T18:19:33.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ModificationJob.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\ModificationJob.aspx.cs",
+              "RelativeDocumentMoniker": "ModificationJob.aspx.cs",
+              "ToolTip": "C:\\Site\\ModificationJob.aspx.cs",
+              "RelativeToolTip": "ModificationJob.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T18:20:50.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AjoutJob.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\AjoutJob.aspx.cs",
+              "RelativeDocumentMoniker": "AjoutJob.aspx.cs",
+              "ToolTip": "C:\\Site\\AjoutJob.aspx.cs",
+              "RelativeToolTip": "AjoutJob.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T17:35:19.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AjoutJob.aspx",
+              "DocumentMoniker": "C:\\Site\\AjoutJob.aspx",
+              "RelativeDocumentMoniker": "AjoutJob.aspx",
+              "ToolTip": "C:\\Site\\AjoutJob.aspx",
+              "RelativeToolTip": "AjoutJob.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T17:31:23.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ModificationEmployer.aspx",
+              "DocumentMoniker": "C:\\Site\\ModificationEmployer.aspx",
+              "RelativeDocumentMoniker": "ModificationEmployer.aspx",
+              "ToolTip": "C:\\Site\\ModificationEmployer.aspx",
+              "RelativeToolTip": "ModificationEmployer.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-15T16:36:14.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreerDemendeConge.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\CreerDemendeConge.aspx.cs",
+              "RelativeDocumentMoniker": "CreerDemendeConge.aspx.cs",
+              "ToolTip": "C:\\Site\\CreerDemendeConge.aspx.cs",
+              "RelativeToolTip": "CreerDemendeConge.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:41:14.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GestionConge.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\GestionConge.aspx.cs",
+              "RelativeDocumentMoniker": "GestionConge.aspx.cs",
+              "ToolTip": "C:\\Site\\GestionConge.aspx.cs",
+              "RelativeToolTip": "GestionConge.aspx.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAUwF4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:10:51.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CreerDemendeConge.aspx",
+              "DocumentMoniker": "C:\\Site\\CreerDemendeConge.aspx",
+              "RelativeDocumentMoniker": "CreerDemendeConge.aspx",
+              "ToolTip": "C:\\Site\\CreerDemendeConge.aspx",
+              "RelativeToolTip": "CreerDemendeConge.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-14T14:38:12.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SuppressionEmployer.aspx.cs",
+              "DocumentMoniker": "C:\\Site\\SuppressionEmployer.aspx.cs",
+              "RelativeDocumentMoniker": "SuppressionEmployer.aspx.cs",
+              "ToolTip": "C:\\Site\\SuppressionEmployer.aspx.cs",
+              "RelativeToolTip": "SuppressionEmployer.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T15:33:09.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SuppressionEmployer.aspx",
+              "DocumentMoniker": "C:\\Site\\SuppressionEmployer.aspx",
+              "RelativeDocumentMoniker": "SuppressionEmployer.aspx",
+              "ToolTip": "C:\\Site\\SuppressionEmployer.aspx",
+              "RelativeToolTip": "SuppressionEmployer.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-14T15:10:33.333Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 126,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

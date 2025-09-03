@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 9.75" name="DataLayerExperience">
+  <DataContextMoniker Name="/DataLayerExperienceDataContext" />
+  <nestedChildShapes>
+    <classShape Id="0899e90c-b894-4c45-8887-1c75e38479a0" absoluteBounds="2, 1, 2, 1.9640629069010416">
+      <DataClassMoniker Name="/DataLayerExperienceDataContext/employe" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4fefe916-5e5b-4ff9-bdf8-fdfb6f15d848" absoluteBounds="2.0149999999999997, 1.46, 1.9700000000000002, 1.4040629069010415" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="58467105-5472-484b-b11c-485fa9f7c50b" absoluteBounds="1, 3.375, 2, 2.1338423665364585">
+      <DataClassMoniker Name="/DataLayerExperienceDataContext/DemandeConge" />
+      <nestedChildShapes>
+        <elementListCompartment Id="68fa95d7-5d7a-48e8-8f5d-1e5b61872c95" absoluteBounds="1.0150000000000001, 3.835, 1.9700000000000002, 1.5738423665364585" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4f83486a-5f74-4df9-ab12-1392bc0d6b72" absoluteBounds="4.5, 3.875, 2, 2.6431807454427081">
+      <DataClassMoniker Name="/DataLayerExperienceDataContext/Job" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d74896ac-afd5-4cfa-a5d0-03fc0fc57d4a" absoluteBounds="4.515, 4.335, 1.9700000000000002, 2.083180745442708" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="bdeeaeca-f2cb-4691-bb63-1d13201d51ef" absoluteBounds="4.875, 0.625, 2, 1.4547245279947918">
+      <DataClassMoniker Name="/DataLayerExperienceDataContext/JobApplication" />
+      <nestedChildShapes>
+        <elementListCompartment Id="aac1179c-8011-45d3-8124-37a9211e934c" absoluteBounds="4.89, 1.085, 1.9700000000000002, 0.89472452799479174" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.6875 : 3.875); (5.6875 : 2.07972452799479)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataLayerExperienceDataContext/Job/Job_JobApplication" />
+      <nodes>
+        <classShapeMoniker Id="4f83486a-5f74-4df9-ab12-1392bc0d6b72" />
+        <classShapeMoniker Id="bdeeaeca-f2cb-4691-bb63-1d13201d51ef" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="ae05dfd1-28c6-412f-a5c1-8ffe3b0ee0d1" absoluteBounds="0.5, 0.75, 2, 1.9640629069010416">
+      <DataClassMoniker Name="/DataLayerExperienceDataContext/JobApplications" />
+      <nestedChildShapes>
+        <elementListCompartment Id="82737d28-6e54-439e-846e-3ce20ed05e6e" absoluteBounds="0.515, 1.21, 1.9700000000000002, 1.4040629069010415" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(4.5 : 6.04476155598958); (0.71875 : 6.04476155598958); (0.71875 : 2.71406290690104)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DataLayerExperienceDataContext/Job/Job_JobApplication1" />
+      <nodes>
+        <classShapeMoniker Id="4f83486a-5f74-4df9-ab12-1392bc0d6b72" />
+        <classShapeMoniker Id="ae05dfd1-28c6-412f-a5c1-8ffe3b0ee0d1" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="d8995a30-59e1-4663-9ec4-39d02a1b37c5" absoluteBounds="3.875, 7.25, 2, 2.3036218261718751">
+      <DataClassMoniker Name="/DataLayerExperienceDataContext/Candidate" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2dbf34af-d9bf-47b9-a66c-9e9a4ef360da" absoluteBounds="3.8899999999999997, 7.71, 1.9700000000000002, 1.743621826171875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

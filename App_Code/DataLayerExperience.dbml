@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="Erp" Class="DataLayerExperienceDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Table Name="dbo.employe" Member="employe">
+    <Type Name="employe">
+      <Column Name="Matricule" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="NomPrenom" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Tel" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="E_mail" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="adresse" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="login" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DemandeConge" Member="DemandeConges">
+    <Type Name="DemandeConge">
+      <Column Name="DemandeCongeID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="EmployeID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DateDemande" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="DateDebut" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="DateFin" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="TypeConge" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Statut" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Decision" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Jobs" Member="Jobs">
+    <Type Name="Job">
+      <Column Name="JobId" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Titre" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="TypeContrat" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Salaire" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Localisation" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DatePublication" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="DateExpiration" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Statut" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="Competences" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Experience" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Association Name="Job_JobApplication" Member="JobApplications" ThisKey="JobId" OtherKey="JobId" Type="JobApplication" />
+      <Association Name="Job_JobApplication1" Member="JobApplications1" ThisKey="JobId" OtherKey="JobId" Type="JobApplications" />
+    </Type>
+  </Table>
+  <Table Name="dbo.JobApplications" Member="JobApplications">
+    <Type Name="JobApplication">
+      <Column Name="ApplicationId" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="JobId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CandidateId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ApplicationDate" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Association Name="Job_JobApplication" Member="Job" ThisKey="JobId" OtherKey="JobId" Type="Job" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.JobApplications" Member="JobApplications1">
+    <Type Name="JobApplications">
+      <Column Name="ApplicationId" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="JobId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="CandidateId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="ApplicationDate" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="Statut" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Score" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Notes" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Association Name="Job_JobApplication1" Member="Job" ThisKey="JobId" OtherKey="JobId" Type="Job" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Candidates" Member="Candidates">
+    <Type Name="Candidate">
+      <Column Name="CandidateId" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NomPrenom" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Telephone" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+      <Column Name="Formation" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="Experience" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Competences" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Salaire" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CV" Type="System.Data.Linq.Binary" DbType="VarBinary(MAX)" CanBeNull="true" UpdateCheck="Never" />
+    </Type>
+  </Table>
+  <Function Name="dbo.CompteUtilisateur" Method="CompteUtilisateur">
+    <ElementType Name="CompteUtilisateurResult">
+      <Column Name="Matricule" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NomPrenom" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Tel" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="E_mail" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="adresse" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="login" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.GetResource" Method="GetResource">
+    <Parameter Name="Id_Ap" Parameter="id_Ap" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Id_Func" Parameter="id_Func" Type="System.Int32" DbType="Int" />
+    <ElementType Name="GetResourceResult">
+      <Column Name="id_perp" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Id_Ap" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Matricule" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Id_Func" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.AjoutResource" Method="AjoutResource">
+    <Parameter Name="Id_Ap" Parameter="id_Ap" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Matricule" Parameter="matricule" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Id_Func" Parameter="id_Func" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.INSERT_EMPLOYE" Method="INSERT_EMPLOYE">
+    <Parameter Name="NomPrenom" Parameter="nomPrenom" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Tel" Parameter="tel" Type="System.Int32" DbType="Int" />
+    <Parameter Name="E_mail" Parameter="e_mail" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="adresse" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="login" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="password" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="ID_Role" Parameter="iD_Role" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ID_Fonction" Parameter="iD_Fonction" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.UPDATE_EMPLOYE" Method="UPDATE_EMPLOYE">
+    <Parameter Name="matricule" Type="System.Int32" DbType="Int" />
+    <Parameter Name="NomPrenom" Parameter="nomPrenom" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Tel" Parameter="tel" Type="System.Int32" DbType="Int" />
+    <Parameter Name="E_mail" Parameter="e_mail" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="adresse" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="login" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="password" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="ID_Role" Parameter="iD_Role" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ID_Fonction" Parameter="iD_Fonction" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.DELETE_EMPLOYE" Method="DELETE_EMPLOYE">
+    <Parameter Name="matricule" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.SELECT_ALL_INFO_ABOUT_EMPLOYE" Method="SELECT_ALL_INFO_ABOUT_EMPLOYE">
+    <ElementType Name="SELECT_ALL_INFO_ABOUT_EMPLOYEResult">
+      <Column Name="Matricule" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NomPrenom" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Tel" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="E_mail" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="adresse" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="login" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="FonctionDescription" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="RoleDescription" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="SalaireDeBase" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TypeDeContrat" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="SituationFamiliale" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="Genre" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="DateDeNaissance" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Nationalite" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="SoldeDeConge" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Photo" Type="System.Data.Linq.Binary" DbType="VarBinary(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SELECT_Fonction" Method="SELECT_Fonction">
+    <ElementType Name="SELECT_FonctionResult">
+      <Column Name="ID_Fonction" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.SELECT_Role" Method="SELECT_Role">
+    <ElementType Name="SELECT_RoleResult">
+      <Column Name="ID_Role" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.UPDATE_RH" Method="UPDATE_RH">
+    <Parameter Name="matricule" Type="System.Int32" DbType="Int" />
+    <Parameter Name="login" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Password" Parameter="password" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.INSERT_DEMANDE_CONGE" Method="INSERT_DEMANDE_CONGE">
+    <Parameter Name="EmployeID" Parameter="employeID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="DateDemande" Parameter="dateDemande" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="DateDebut" Parameter="dateDebut" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="DateFin" Parameter="dateFin" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="TypeConge" Parameter="typeConge" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Statut" Parameter="statut" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Decision" Parameter="decision" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.DELETE_DEMANDE_CONGE" Method="DELETE_DEMANDE_CONGE">
+    <Parameter Name="DemandeCongeID" Parameter="demandeCongeID" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.SELECT_DEMANDE_CONGE" Method="SELECT_DEMANDE_CONGE">
+    <ElementType Name="SELECT_DEMANDE_CONGEResult">
+      <Column Name="DemandeCongeID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="EmployeID" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="DateDemande" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="DateDebut" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="DateFin" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="TypeConge" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Statut" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Decision" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.UPDATE_DEMANDE_CONGE" Method="UPDATE_DEMANDE_CONGE">
+    <Parameter Name="DemandeCongeID" Parameter="demandeCongeID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="EmployeID" Parameter="employeID" Type="System.Int32" DbType="Int" />
+    <Parameter Name="DateDemande" Parameter="dateDemande" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="DateDebut" Parameter="dateDebut" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="DateFin" Parameter="dateFin" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="TypeConge" Parameter="typeConge" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Statut" Parameter="statut" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Decision" Parameter="decision" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.SELECT_EMPOLYE_BY_ID" Method="SELECT_EMPOLYE_BY_ID">
+    <Parameter Name="matricule" Type="System.Int32" DbType="Int" />
+    <ElementType Name="SELECT_EMPOLYE_BY_IDResult">
+      <Column Name="Matricule" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NomPrenom" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Tel" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="E_mail" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="adresse" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="login" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(MAX) NOT NULL" CanBeNull="false" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.DELETE_JOB" Method="DELETE_JOB">
+    <Parameter Name="JobId" Parameter="jobId" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.INSERT_JOB" Method="INSERT_JOB">
+    <Parameter Name="Titre" Parameter="titre" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Description" Parameter="description" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="TypeContrat" Parameter="typeContrat" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Salaire" Parameter="salaire" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Localisation" Parameter="localisation" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="DateExpiration" Parameter="dateExpiration" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Competences" Parameter="competences" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="Experience" Parameter="experience" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Statut" Parameter="statut" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.SELECT_ALL_JOBS" Method="SELECT_ALL_JOBS">
+    <ElementType Name="SELECT_ALL_JOBSResult">
+      <Column Name="JobId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Titre" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="TypeContrat" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Salaire" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Localisation" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DatePublication" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="DateExpiration" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Statut" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="NombreCandidatures" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Competences" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="Experience" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.UPDATE_JOB" Method="UPDATE_JOB">
+    <Parameter Name="JobId" Parameter="jobId" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Titre" Parameter="titre" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Description" Parameter="description" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="TypeContrat" Parameter="typeContrat" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Salaire" Parameter="salaire" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Localisation" Parameter="localisation" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="DateExpiration" Parameter="dateExpiration" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Competences" Parameter="competences" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="Experience" Parameter="experience" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="Statut" Parameter="statut" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.DELETE_JOBAPPLICATION" Method="DELETE_JOBAPPLICATION">
+    <Parameter Name="ApplicationId" Parameter="applicationId" Type="System.Int32" DbType="Int" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.INSERT_JOBAPPLICATION" Method="INSERT_JOBAPPLICATION">
+    <Parameter Name="JobId" Parameter="jobId" Type="System.Int32" DbType="Int" />
+    <Parameter Name="CandidateId" Parameter="candidateId" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ApplicationDate" Parameter="applicationDate" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Statut" Parameter="statut" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Score" Parameter="score" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Notes" Parameter="notes" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.SELECT_ALL_JOBAPPLICATIONS" Method="SELECT_ALL_JOBAPPLICATIONS">
+    <Parameter Name="JobId" Parameter="jobId" Type="System.Int32" DbType="Int" />
+    <ElementType Name="SELECT_ALL_JOBAPPLICATIONSResult">
+      <Column Name="ApplicationId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="JobId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Titre" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+      <Column Name="TypeContrat" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="JobSalaire" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Localisation" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="DatePublication" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="DateExpiration" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="JobStatut" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="JobCompetences" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="JobExperience" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="CandidateId" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="NomPrenom" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Telephone" Type="System.String" DbType="NVarChar(30)" CanBeNull="true" />
+      <Column Name="DateCandidature" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="ApplicationStatut" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Formation" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="CandidateExperience" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CandidateCompetences" Type="System.String" DbType="NVarChar(500)" CanBeNull="true" />
+      <Column Name="CandidateSalaire" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="CV" Type="System.Data.Linq.Binary" DbType="VarBinary(MAX)" CanBeNull="true" />
+      <Column Name="Score" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Notes" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </ElementType>
+  </Function>
+  <Function Name="dbo.UPDATE_JOBAPPLICATION" Method="UPDATE_JOBAPPLICATION">
+    <Parameter Name="ApplicationId" Parameter="applicationId" Type="System.Int32" DbType="Int" />
+    <Parameter Name="JobId" Parameter="jobId" Type="System.Int32" DbType="Int" />
+    <Parameter Name="CandidateId" Parameter="candidateId" Type="System.Int32" DbType="Int" />
+    <Parameter Name="ApplicationDate" Parameter="applicationDate" Type="System.DateTime" DbType="DateTime" />
+    <Parameter Name="Statut" Parameter="statut" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Score" Parameter="score" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Notes" Parameter="notes" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>
